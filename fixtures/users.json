@@ -1,0 +1,50 @@
+[
+  {
+    "id": "11111111-0000-4000-8000-000000000001",
+    "name": "Rachel Okafor",
+    "email": "r.okafor@lakesidebh.example",
+    "role": "clinician"
+  },
+  {
+    "id": "11111111-0000-4000-8000-000000000002",
+    "name": "Daniel Whitfield",
+    "email": "d.whitfield@lakesidebh.example",
+    "role": "clinician"
+  },
+  {
+    "id": "11111111-0000-4000-8000-000000000003",
+    "name": "Priya Raman",
+    "email": "p.raman@lakesidebh.example",
+    "role": "clinician"
+  },
+  {
+    "id": "11111111-0000-4000-8000-000000000004",
+    "name": "Marcus Bellamy",
+    "email": "m.bellamy@lakesidebh.example",
+    "role": "clinician"
+  },
+  {
+    "id": "11111111-0000-4000-8000-000000000005",
+    "name": "Sofia Nardelli",
+    "email": "s.nardelli@lakesidebh.example",
+    "role": "clinician"
+  },
+  {
+    "id": "11111111-0000-4000-8000-000000000006",
+    "name": "Helen Vasquez",
+    "email": "h.vasquez@lakesidebh.example",
+    "role": "supervisor"
+  },
+  {
+    "id": "11111111-0000-4000-8000-000000000007",
+    "name": "Tobias Lindqvist",
+    "email": "t.lindqvist@lakesidebh.example",
+    "role": "supervisor"
+  },
+  {
+    "id": "11111111-0000-4000-8000-000000000008",
+    "name": "Grace Amadi",
+    "email": "g.amadi@lakesidebh.example",
+    "role": "admin"
+  }
+]

@@ -1,0 +1,134 @@
+@import 'tailwindcss';
+
+/*
+ * A calm, low-chroma palette. Clinical software is read for hours by tired
+ * people; saturated colour is reserved for status, which is the only thing
+ * that should compete for attention.
+ */
+@theme {
+  --color-ink-50: #f6f7f9;
+  --color-ink-100: #eceef2;
+  --color-ink-200: #d7dbe3;
+  --color-ink-300: #b3bac8;
+  --color-ink-400: #8a93a6;
+  --color-ink-500: #67708550;
+  --color-ink-600: #4d5568;
+  --color-ink-700: #3a4152;
+  --color-ink-800: #262c39;
+  --color-ink-900: #171b24;
+  --color-ink-950: #0e1119;
+
+  --color-slate-accent: #2f6f8f;
+  --color-draft: #b45309;
+  --color-ready: #1d4ed8;
+  --color-final: #15803d;
+  --color-alert: #b91c1c;
+}
+
+:root {
+  --bg: #f6f7f9;
+  --surface: #ffffff;
+  --surface-2: #f0f2f6;
+  --border: #d7dbe3;
+  --text: #171b24;
+  --text-muted: #5a6377;
+  --accent: #2f6f8f;
+  --accent-soft: #e4eef4;
+  --danger: #b91c1c;
+  --danger-soft: #fdeaea;
+  --warn-soft: #fdf3e3;
+  --ok-soft: #e6f4ea;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0e1119;
+    --surface: #171b24;
+    --surface-2: #1e2331;
+    --border: #313849;
+    --text: #e8ebf1;
+    --text-muted: #98a1b5;
+    --accent: #6bb2d4;
+    --accent-soft: #17303d;
+    --danger: #f87171;
+    --danger-soft: #341a1a;
+    --warn-soft: #33270f;
+    --ok-soft: #14301d;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  /*
+   * Always reserve the scrollbar gutter.
+   *
+   * Without this, filtering to a short list stops the page scrolling, the
+   * scrollbar disappears, and the centred layout jumps sideways by its width —
+   * the whole board slides left to right as you move between filter chips.
+   * Nothing about the chips causes it; the row count does.
+   */
+  scrollbar-gutter: stable;
+}
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family:
+    ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  /* The page body must never scroll sideways on a phone. */
+  overflow-x: hidden;
+}
+
+/* Visible focus everywhere. Clinicians tab through these forms. */
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 3px;
+}
+
+@layer utilities {
+  .surface {
+    background: var(--surface);
+    border: 1px solid var(--border);
+  }
+  .muted {
+    color: var(--text-muted);
+  }
+
+  /* Skeletons are sized to the content they replace, so nothing shifts when
+     data lands on a slow connection. */
+  .skeleton {
+    background: linear-gradient(90deg, var(--surface-2) 25%, var(--border) 50%, var(--surface-2) 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.4s ease-in-out infinite;
+    border-radius: 4px;
+  }
+  @keyframes shimmer {
+    0% {
+      background-position: 200% 0;
+    }
+    100% {
+      background-position: -200% 0;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .skeleton {
+      animation: none;
+    }
+  }
+
+  /* Tap targets. A clinician using this between sessions is on a phone,
+     one-handed, in a hurry. */
+  .tap {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}

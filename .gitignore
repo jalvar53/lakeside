@@ -1,0 +1,38 @@
+# The brief itself belongs to the practice, not to this repository. Publishing
+# their hiring material is not mine to do.
+MMHC_Full_Stack_Work_Test.pdf
+*.pdf
+
+# Local editor / agent tooling, not part of the deliverable.
+.claude/
+
+node_modules/
+.next/
+out/
+build/
+dist/
+
+# Local store. Contains (fictional) PHI — never committed.
+data/
+*.db
+*.db-shm
+*.db-wal
+
+# .env.example carries the development values and IS committed, deliberately, so
+# the quickstart is one command. A local .env overrides it and is not.
+.env
+.env.local
+.env.production
+
+.DS_Store
+*.log
+npm-debug.log*
+
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+coverage/
+
+next-env.d.ts
+tsconfig.tsbuildinfo

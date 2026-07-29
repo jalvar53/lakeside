@@ -1,0 +1,8 @@
+# Normalise line endings so a clone on macOS or Linux gets LF regardless of the
+# platform this was authored on. Without it, every file committed from Windows
+# arrives with CRLF and the first cross-platform diff is noise.
+* text=auto eol=lf
+
+# Binary — never touch these.
+*.png binary
+*.pdf binary

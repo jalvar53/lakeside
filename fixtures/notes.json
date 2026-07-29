@@ -1,0 +1,177 @@
+[
+  {
+    "id": "33333333-0000-4000-8000-000000000001",
+    "sessionId": "22222222-0000-4000-8000-000000000001",
+    "status": "finalized",
+    "content": "S: Patient reports continued difficulty with sleep onset, estimating 60-90 minutes to fall asleep most nights. Describes work stressors as \"constant\" since the reorganization.\n\nO: Alert, oriented, well-groomed. Mood reported as \"tired.\" Affect congruent, mildly constricted. No SI/HI. Speech normal rate and volume.\n\nA: Generalized anxiety with prominent sleep disturbance. Symptoms consistent with prior presentation; no acute change. Patient engaged and using thought records between sessions.\n\nP: Continue weekly CBT. Introduced stimulus control protocol for sleep. Patient to complete sleep diary for two weeks. Next session 2026-07-13.",
+    "updatedAt": "2026-07-07T15:12:00.000Z"
+  },
+  {
+    "id": "33333333-0000-4000-8000-000000000002",
+    "sessionId": "22222222-0000-4000-8000-000000000002",
+    "status": "finalized",
+    "content": "S: Patient describes a difficult week following a conversation with their sibling. Reports feeling \"dismissed\" and ruminating for several days afterward.\n\nO: On time, engaged. Tearful briefly when discussing family of origin. Recovered within session. No SI/HI.\n\nA: Depressive symptoms in partial remission. Interpersonal conflict is a recurring trigger; patient is beginning to identify the pattern independently, which is new.\n\nP: Continue weekly individual therapy. Assigned interpersonal effectiveness worksheet. Reviewed crisis contacts as routine practice.",
+    "updatedAt": "2026-07-07T16:40:00.000Z"
+  },
+  {
+    "id": "33333333-0000-4000-8000-000000000003",
+    "sessionId": "22222222-0000-4000-8000-000000000003",
+    "status": "finalized",
+    "content": "S: Patient reports two panic episodes this week, both while driving on the highway. Describes anticipatory anxiety building since the first episode.\n\nO: Somewhat restless in session. Denies SI/HI. Reports appetite and sleep stable.\n\nA: Panic disorder with situational avoidance emerging. Avoidance is early enough to interrupt.\n\nP: Began interoceptive exposure hierarchy. Patient agreed to two short highway drives before next session with a support person available. Psychoeducation on the avoidance cycle provided.",
+    "updatedAt": "2026-07-08T17:25:00.000Z"
+  },
+  {
+    "id": "33333333-0000-4000-8000-000000000004",
+    "sessionId": "22222222-0000-4000-8000-000000000004",
+    "status": "finalized",
+    "content": "S: Couple presents following an argument about finances earlier in the week. Both report the argument escalated faster than usual.\n\nO: Both partners present and participating. Partner A initially guarded, softened in second half. Partner B tearful at points. No indication of intimate partner violence; screened separately at intake and again today.\n\nA: Pursue-withdraw pattern remains the primary dynamic. Financial content is the trigger, not the issue.\n\nP: Introduced structured speaker-listener technique. Both agreed to a weekly 20-minute check-in at home. Next session in two weeks.",
+    "updatedAt": "2026-07-08T18:05:00.000Z"
+  },
+  {
+    "id": "33333333-0000-4000-8000-000000000005",
+    "sessionId": "22222222-0000-4000-8000-000000000005",
+    "status": "finalized",
+    "content": "S: Patient reports improved mood over the past two weeks. Returned to running three times weekly.\n\nO: Bright affect, notably more animated than prior sessions. Good eye contact. No SI/HI.\n\nA: Significant improvement in depressive symptoms. Behavioral activation appears to be the effective component.\n\nP: Continue biweekly sessions. Discussed relapse prevention planning as symptoms remit. Patient receptive to spacing sessions if gains hold.",
+    "updatedAt": "2026-07-09T15:20:00.000Z"
+  },
+  {
+    "id": "33333333-0000-4000-8000-000000000006",
+    "sessionId": "22222222-0000-4000-8000-000000000006",
+    "status": "finalized",
+    "content": "INTAKE ASSESSMENT\n\nPresenting concern: Patient self-referred for \"anxiety that has gotten worse over the last year.\" Reports difficulty concentrating at work and avoiding social commitments.\n\nHistory: No prior psychiatric hospitalization. One prior course of therapy approximately six years ago, described as helpful. No current psychotropic medication.\n\nRisk: Denies current or past SI/HI. No history of self-harm. Denies substance use beyond occasional alcohol.\n\nMental status: Alert, oriented x3. Cooperative. Speech normal. Mood \"anxious,\" affect congruent. Thought process linear. Insight and judgment intact.\n\nImpression: Presentation consistent with generalized anxiety. Good candidate for structured CBT.\n\nPlan: Weekly individual therapy. Baseline measures administered. Referral to prescriber discussed; patient prefers to begin with therapy alone.",
+    "updatedAt": "2026-07-09T19:30:00.000Z"
+  },
+  {
+    "id": "33333333-0000-4000-8000-000000000007",
+    "sessionId": "22222222-0000-4000-8000-000000000007",
+    "status": "finalized",
+    "content": "S: Patient completed the sleep diary as assigned. Reports sleep onset improved to approximately 30 minutes on most nights.\n\nO: Visibly less fatigued than prior session. Engaged throughout. No SI/HI.\n\nA: Stimulus control protocol producing measurable benefit. Work stressors persist but patient reports less rumination at night.\n\nP: Continue weekly CBT. Maintain sleep protocol. Begin addressing workplace boundary-setting next session.",
+    "updatedAt": "2026-07-13T15:05:00.000Z"
+  },
+  {
+    "id": "33333333-0000-4000-8000-000000000008",
+    "sessionId": "22222222-0000-4000-8000-000000000008",
+    "status": "finalized",
+    "content": "S: Patient reports the week was \"flat.\" Denies significant distress but also denies any positive events when asked.\n\nO: Psychomotor slowing noted. Affect blunted relative to prior sessions. Denies SI/HI on direct questioning.\n\nA: Possible early depressive recurrence. Change from baseline is notable and worth monitoring closely.\n\nP: Increased to weekly from biweekly. Administered PHQ-9 (score discussed with patient). Safety plan reviewed and updated. Patient agreed to contact clinic if symptoms worsen before next session.",
+    "updatedAt": "2026-07-14T16:15:00.000Z"
+  },
+  {
+    "id": "33333333-0000-4000-8000-000000000009",
+    "sessionId": "22222222-0000-4000-8000-000000000009",
+    "status": "finalized",
+    "content": "S: Patient discussed an upcoming presentation at work that has been a source of anticipatory anxiety for several weeks.\n\nO: Engaged, good humor. Able to challenge catastrophic predictions with minimal prompting, which is a change.\n\nA: Cognitive restructuring skills are generalizing outside session.\n\nP: Continue weekly. Patient to complete a behavioral experiment around the presentation and report outcome.",
+    "updatedAt": "2026-07-14T18:20:00.000Z"
+  },
+  {
+    "id": "33333333-0000-4000-8000-000000000010",
+    "sessionId": "22222222-0000-4000-8000-000000000010",
+    "status": "finalized",
+    "content": "S: Family session with both parents and adolescent. Presenting concern remains school refusal.\n\nO: Adolescent initially withdrawn, participated more in the second half. Parents differ in approach; father favors firmer consequences, mother favors accommodation.\n\nA: Parental inconsistency is maintaining the avoidance. Adolescent anxiety is genuine and not oppositional in nature.\n\nP: Psychoeducation provided to both parents on accommodation. Agreed on a graduated return plan with consistent morning routine. Follow-up in one week. Coordination with school counselor discussed; parents to sign release.",
+    "updatedAt": "2026-07-15T17:00:00.000Z"
+  },
+  {
+    "id": "33333333-0000-4000-8000-000000000025",
+    "sessionId": "22222222-0000-4000-8000-000000000025",
+    "status": "finalized",
+    "content": "GROUP THERAPY NOTE\n\nGroup: Adult anxiety skills group, session 6 of 12. Six members present.\n\nFocus: Cognitive defusion techniques. Members practiced identifying fused thoughts and applying distancing language.\n\nThis member: Participated actively, volunteered an example from their own week without prompting, which is a shift from earlier sessions where they observed only. Appeared comfortable with the group. No SI/HI.\n\nPlan: Continue group participation. Individual check-in scheduled to review progress at the midpoint.",
+    "updatedAt": "2026-07-16T19:15:00.000Z"
+  },
+  {
+    "id": "33333333-0000-4000-8000-000000000011",
+    "sessionId": "22222222-0000-4000-8000-000000000011",
+    "status": "ready",
+    "content": "MEDICATION MANAGEMENT\n\nS: Patient reports tolerating current regimen without significant side effects. Notes mild dry mouth, not distressing. Adherence reported as consistent.\n\nO: Vitals within normal limits. No tremor. Affect brighter than at initiation.\n\nA: Partial response at current dose. Anxiety symptoms improved; residual sleep disturbance persists.\n\nP: Continue current dose for four more weeks before considering adjustment. Discussed sleep hygiene in coordination with therapy. Follow-up in four weeks.",
+    "updatedAt": "2026-07-16T14:10:00.000Z"
+  },
+  {
+    "id": "33333333-0000-4000-8000-000000000012",
+    "sessionId": "22222222-0000-4000-8000-000000000012",
+    "status": "ready",
+    "content": "S: Patient reports applying the interpersonal effectiveness skills during a follow-up conversation with their sibling. Describes the outcome as \"not perfect but better.\"\n\nO: Engaged, reflective. Mood improved from prior session. No SI/HI.\n\nA: Meaningful skill generalization. Patient's self-assessment is appropriately calibrated rather than all-or-nothing, which is itself progress.\n\nP: Continue weekly. Begin exploring longer-standing family-of-origin patterns as tolerated.",
+    "updatedAt": "2026-07-20T15:30:00.000Z"
+  },
+  {
+    "id": "33333333-0000-4000-8000-000000000013",
+    "sessionId": "22222222-0000-4000-8000-000000000013",
+    "status": "ready",
+    "content": "S: Patient completed both assigned highway drives. Reports anxiety peaked at approximately 6/10 and declined without escape.\n\nO: Notably proud when describing the exposures. Animated, engaged.\n\nA: Exposure proceeding well. No avoidance consolidation. Patient's confidence in the model has increased.\n\nP: Extend hierarchy to solo highway driving. Continue weekly sessions.",
+    "updatedAt": "2026-07-20T17:45:00.000Z"
+  },
+  {
+    "id": "33333333-0000-4000-8000-000000000014",
+    "sessionId": "22222222-0000-4000-8000-000000000014",
+    "status": "ready",
+    "content": "S: Couple reports completing four of the agreed weekly check-ins. Both describe the structure as \"awkward but useful.\"\n\nO: Both partners present. Noticeably less interruption than prior sessions. Partner A initiated repair once during session unprompted.\n\nA: Pursue-withdraw cycle interrupting more readily. Structure appears to be doing the work.\n\nP: Continue biweekly. Introduce emotion-focused work now that de-escalation is more reliable.",
+    "updatedAt": "2026-07-21T16:00:00.000Z"
+  },
+  {
+    "id": "33333333-0000-4000-8000-000000000015",
+    "sessionId": "22222222-0000-4000-8000-000000000015",
+    "status": "ready",
+    "content": "S: Unscheduled session at patient request following a difficult weekend. Patient reports a lapse in exercise routine and low mood for several days.\n\nO: Subdued but engaged. Denies SI/HI on direct questioning. No change in appetite or sleep.\n\nA: Brief symptomatic dip in the context of routine disruption, not a return to baseline severity. Patient sought support proactively, which is a notable change from earlier in treatment.\n\nP: Normalized fluctuation. Reviewed behavioral activation plan. Returning to regular biweekly schedule. Patient declined additional interim contact but is aware of options.",
+    "updatedAt": "2026-07-21T19:20:00.000Z"
+  },
+  {
+    "id": "33333333-0000-4000-8000-000000000016",
+    "sessionId": "22222222-0000-4000-8000-000000000016",
+    "status": "ready",
+    "content": "S: Second session. Patient reports the between-session monitoring form was \"harder than expected\" but completed most days.\n\nO: Cooperative, somewhat guarded. Warmed over the course of the session. No SI/HI.\n\nA: Early engagement is adequate. Guardedness appears characterological rather than resistance to treatment specifically.\n\nP: Continue weekly. Prioritize alliance-building over protocol pace for the next several sessions.",
+    "updatedAt": "2026-07-22T14:35:00.000Z"
+  },
+  {
+    "id": "33333333-0000-4000-8000-000000000017",
+    "sessionId": "22222222-0000-4000-8000-000000000017",
+    "status": "draft",
+    "content": "S: Patient reports the workplace boundary conversation went better than anticipated. Manager was receptive to the proposed change in meeting load.\n\nO: Engaged, brighter affect. Sleep continues to be improved per diary.\n\nA: \n\nP: ",
+    "updatedAt": "2026-07-23T14:05:00.000Z"
+  },
+  {
+    "id": "33333333-0000-4000-8000-000000000018",
+    "sessionId": "22222222-0000-4000-8000-000000000018",
+    "status": "draft",
+    "content": "S: First session following intake. Patient discussed goals for treatment and prior experience with therapy.\n\nO: Alert, cooperative, appropriately dressed. No SI/HI.\n\nA: Draft — need to review intake measures before completing.\n\nP: ",
+    "updatedAt": "2026-07-23T15:10:00.000Z"
+  },
+  {
+    "id": "33333333-0000-4000-8000-000000000019",
+    "sessionId": "22222222-0000-4000-8000-000000000019",
+    "status": "draft",
+    "content": "S: Patient reports mood remains low but denies worsening. Attended one social commitment this week after several cancellations.\n\nO: Psychomotor slowing less pronounced than prior session. Denies SI/HI.\n\nA: Possible early stabilization. PHQ-9 repeated today.\n\nP: Continue weekly. ",
+    "updatedAt": "2026-07-24T16:20:00.000Z"
+  },
+  {
+    "id": "33333333-0000-4000-8000-000000000020",
+    "sessionId": "22222222-0000-4000-8000-000000000020",
+    "status": "draft",
+    "content": "S: Patient delivered the work presentation. Reports anxiety was high beforehand and dropped substantially once underway.\n\nO: Visibly pleased. Engaged throughout.\n\nA: Behavioral experiment disconfirmed the catastrophic prediction.\n\nP: ",
+    "updatedAt": "2026-07-24T17:50:00.000Z"
+  },
+  {
+    "id": "33333333-0000-4000-8000-000000000021",
+    "sessionId": "22222222-0000-4000-8000-000000000021",
+    "status": "draft",
+    "content": "S: Family session. Adolescent attended school four of five days this week using the graduated plan.\n\nO: Adolescent more forthcoming than prior sessions. Parents reported greater consistency between them.\n\nA: \n\nP: ",
+    "updatedAt": "2026-07-27T14:30:00.000Z"
+  },
+  {
+    "id": "33333333-0000-4000-8000-000000000022",
+    "sessionId": "22222222-0000-4000-8000-000000000022",
+    "status": "draft",
+    "content": "MEDICATION MANAGEMENT\n\nS: Four-week follow-up. Patient reports continued tolerance. Sleep disturbance persists.\n\nO: Vitals within normal limits.\n\nA: \n\nP: Consider dose adjustment — discuss with patient next visit.",
+    "updatedAt": "2026-07-27T14:45:00.000Z"
+  },
+  {
+    "id": "33333333-0000-4000-8000-000000000023",
+    "sessionId": "22222222-0000-4000-8000-000000000023",
+    "status": "draft",
+    "content": "S: Patient discussed family-of-origin material for the first time in depth. Described a pattern of being expected to manage others' emotions from an early age.\n\nO: Tearful at points, recovered within session. No SI/HI.\n\nA: \n\nP: ",
+    "updatedAt": "2026-07-27T16:15:00.000Z"
+  },
+  {
+    "id": "33333333-0000-4000-8000-000000000024",
+    "sessionId": "22222222-0000-4000-8000-000000000024",
+    "status": "draft",
+    "content": "S: Session held by covering clinician; assigned clinician was out. Patient reports ongoing adjustment difficulties following a recent relocation.\n\nO: Alert, cooperative. Denies SI/HI.\n\nA: Adjustment-related presentation. Continuity of care needs to be established — this session is not yet attributed to a treating clinician in the system.\n\nP: Assign treating clinician and schedule regular follow-up.",
+    "updatedAt": "2026-07-27T18:10:00.000Z"
+  }
+]

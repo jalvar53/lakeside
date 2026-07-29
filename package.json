@@ -1,0 +1,46 @@
+{
+  "name": "lakeside-session-console",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.11"
+  },
+  "scripts": {
+    "quickstart": "npm install && npm run db:reset && npm run dev",
+    "setup": "npm install && npm run db:reset",
+    "env": "node scripts/ensure-env.mjs",
+    "db:reset": "npm run env && tsx src/db/seed.ts",
+    "dev": "npm run env && next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test e2e/note-review.spec.ts",
+    "screenshots": "playwright test e2e/screenshots.spec.ts",
+    "webhook:demo": "tsx scripts/send-webhook-events.ts",
+    "audit:deliverables": "tsx scripts/audit-deliverables.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.62.7",
+    "better-sqlite3": "^12.2.0",
+    "drizzle-orm": "^0.38.2",
+    "next": "^15.1.3",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.1",
+    "@tailwindcss/postcss": "^4.0.0",
+    "@types/better-sqlite3": "^7.6.12",
+    "@types/node": "^22.10.2",
+    "@types/react": "^19.0.2",
+    "@types/react-dom": "^19.0.2",
+    "tailwindcss": "^4.0.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}
